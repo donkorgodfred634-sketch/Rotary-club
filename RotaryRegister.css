@@ -1,0 +1,331 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f5;
+}
+
+header {
+    background: linear-gradient(135deg, #003b99 0%, #0066cc 100%);
+    color: white;
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo-section img {
+    height: 80px;
+    width: auto;
+}
+
+.header-text h1 {
+    font-size: 2.5em;
+    margin-bottom: 5px;
+}
+
+.header-text p {
+    font-size: 1.1em;
+    font-style: italic;
+}
+
+nav {
+    background-color: #003b99;
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    display: block;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #ffc000;
+    color: #003b99;
+    border-radius: 4px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.registration-section {
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.registration-section h2 {
+    color: #003b99;
+    font-size: 2.2em;
+    margin-bottom: 15px;
+    border-bottom: 4px solid #ffc000;
+    padding-bottom: 15px;
+}
+
+.intro-text {
+    color: #666;
+    font-size: 1.05em;
+    margin-bottom: 30px;
+    line-height: 1.8;
+}
+
+.registration-form {
+    display: grid;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group label {
+    color: #003b99;
+    font-weight: 600;
+    margin-bottom: 8px;
+    font-size: 1em;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+    padding: 12px 15px;
+    border: 2px solid #e0e0e0;
+    border-radius: 6px;
+    font-size: 1em;
+    font-family: inherit;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-group input[type="text"]:focus,
+.form-group input[type="email"]:focus,
+.form-group input[type="tel"]:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #003b99;
+    box-shadow: 0 0 0 3px rgba(0, 59, 153, 0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 6px;
+    border-left: 4px solid #ffc000;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-top: 3px;
+    cursor: pointer;
+    accent-color: #003b99;
+}
+
+.checkbox-group label {
+    color: #555;
+    font-weight: 500;
+    cursor: pointer;
+    margin: 0;
+}
+
+.submit-btn {
+    background-color: #003b99;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #ffc000;
+    color: #003b99;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 59, 153, 0.3);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.form-note {
+    text-align: center;
+    color: #999;
+    font-size: 0.9em;
+    margin-top: 15px;
+}
+
+.success-message {
+    text-align: center;
+    padding: 40px;
+    background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
+    border-radius: 10px;
+    border-left: 5px solid #28a745;
+}
+
+.success-message h3 {
+    color: #003b99;
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+.success-message p {
+    color: #666;
+    font-size: 1.05em;
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+.btn-return {
+    display: inline-block;
+    background-color: #003b99;
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-return:hover {
+    background-color: #ffc000;
+    color: #003b99;
+}
+
+footer {
+    background-color: #003b99;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+.footer-logo {
+    height: 40px;
+    margin-top: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    
+    .header-text h1 {
+        font-size: 1.8em;
+    }
+    
+    .header-text p {
+        font-size: 0.95em;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+    
+    nav a {
+        border-bottom: 1px solid rgba(255,255,255,0.2);
+    }
+    
+    .container {
+        padding: 20px 10px;
+    }
+    
+    .registration-section {
+        padding: 25px 15px;
+    }
+    
+    .registration-section h2 {
+        font-size: 1.8em;
+    }
+    
+    .intro-text {
+        font-size: 0.95em;
+    }
+    
+    .checkbox-group {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .checkbox-group input[type="checkbox"] {
+        margin-top: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-section img {
+        height: 60px;
+    }
+    
+    .header-text h1 {
+        font-size: 1.5em;
+    }
+    
+    .registration-section {
+        padding: 20px 12px;
+    }
+    
+    .registration-section h2 {
+        font-size: 1.5em;
+    }
+    
+    .submit-btn {
+        width: 100%;
+        padding: 12px 20px;
+    }
+}
